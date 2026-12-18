@@ -1,5 +1,5 @@
 /**
- * Bloom volunteer quiz: server side (Google Apps Script).
+ * Nneka volunteer quiz: server side (Google Apps Script).
  * Marks each quiz, allows 2 attempts per email/phone, saves results
  * to the "Attempts" sheet and emails the organiser.
  * Setup steps: see README.md.
@@ -82,9 +82,9 @@ function doPost(e) {
 
     MailApp.sendEmail({
       to: OWNER_EMAIL,
-      subject: 'Bloom volunteer quiz: ' + name + (passed ? ' PASSED ' : ' did not pass ') + '(' + score + '/' + ANSWERS.length + ')',
+      subject: 'Nneka volunteer quiz: ' + name + (passed ? ' PASSED ' : ' did not pass ') + '(' + score + '/' + ANSWERS.length + ')',
       body:
-        'A volunteer has submitted the Bloom quiz.\n\n' +
+        'A volunteer has submitted the Nneka quiz.\n\n' +
         'Full name: ' + name + '\n' +
         'Phone: ' + rawPhone + '\n' +
         'Email: ' + email + '\n' +

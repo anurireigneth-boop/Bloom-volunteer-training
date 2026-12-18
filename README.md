@@ -1,6 +1,6 @@
-# Bloom volunteer training
+# Nneka volunteer training
 
-A web page where people who want to volunteer with Bloom can **read the volunteer guide** or **take the quiz**.
+A web page where people who want to volunteer with Nneka can **read the volunteer guide** or **take the quiz**.
 
 - 30 questions, pass mark **24**, **2 attempts** per person (counted by email *and* phone number)
 - Full name, phone number and email are required on every attempt
@@ -25,7 +25,7 @@ For a stricter setup (attempts checked on the server, answers hidden, every resu
 
 ## Optional: stricter setup with Google Apps Script (about 10 minutes, once)
 
-1. **Make the Sheet.** Go to sheets.google.com while signed in as anurireigneth@gmail.com and create a blank sheet named `Bloom volunteer results`.
+1. **Make the Sheet.** Go to sheets.google.com while signed in as anurireigneth@gmail.com and create a blank sheet named `Nneka volunteer results`.
 2. **Add the script.** In the Sheet, open **Extensions › Apps Script**. Delete what's there, paste everything from `apps-script/Code.gs`, and press **Save**.
 3. **Deploy it.** Click **Deploy › New deployment**, choose type **Web app**, set
    - *Execute as:* **Me**
@@ -35,7 +35,7 @@ For a stricter setup (attempts checked on the server, answers hidden, every resu
 4. **Copy the Web app URL** (it ends in `/exec`).
 5. **Connect the page.** In `index.html`, find `const ENDPOINT = '';` and paste the URL between the quotes, then save and push to GitHub. (You can then delete the `KEY` line from `index.html` so the answers are no longer in the page.)
 
-Each time someone submits, you get an email like *"Bloom volunteer quiz: Ada Okafor PASSED (27/30)"*, and a new row appears in the **Attempts** tab.
+Each time someone submits, you get an email like *"Nneka volunteer quiz: Ada Okafor PASSED (27/30)"*, and a new row appears in the **Attempts** tab.
 
 ## Deploy on Vercel
 
